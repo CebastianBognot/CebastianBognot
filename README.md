@@ -1,7 +1,4 @@
-<div align="center">
-  <img src="photo.jpg" alt="Cebastian Cuthbert A. Bognot" width="180" style="border-radius:50%">
-  <h1>Hi, I'm Cebastian Cuthbert A. Bognot 👋</h1>
-</div>
+# Hi, I'm Cebastian Cuthbert A. Bognot 👋
 
 ## 👨‍💻 About Me
 I am Cebastian Cuthbert A. Bognot, with a flair for coding and database management skills. I thrive on tackling complex problems and crafting elegant solutions. My journey in tech started when I took the BS Information Technology program.
